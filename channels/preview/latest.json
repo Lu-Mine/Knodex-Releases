@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "0.1.0-dev.4",
+  "build": 8,
+  "channel": "preview",
+  "releasedAt": "2026-12-16T00:02:14.000Z",
+  "notes": "**Full Changelog**: https://github.com/Lu-Mine/Knodex/compare/v0.1.0-dev.1...v0.1.0-dev.4",
+  "files": {
+    "windows-x64": {
+      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/v0.1.0-dev.4/Knodex-0.1.0-dev.4-windows-x64-setup.exe",
+      "size": 13948209,
+      "sha256": "4c598ea4eae33813cbf3002c88205280470fefcf4b141c0ca08445775a4b2156"
+    },
+    "android-arm64-v8a": {
+      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/v0.1.0-dev.4/Knodex-0.1.0-dev.4-android-arm64-v8a.apk",
+      "size": 25982684,
+      "sha256": "6283da3bde2fa420e48e8a436a771599ef041a09f0e5d780c34aa79115204241"
+    },
+    "android-universal": {
+      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/v0.1.0-dev.4/Knodex-0.1.0-dev.4-android-universal.apk",
+      "size": 73180571,
+      "sha256": "6f204d52e413b092c71ded1f66fee554c4d1f0ef2a9726dd00e8c25cabcb8007"
+    }
+  },
+  "signatures": {
+    "knodex-update-2026-01": "PRHY15S0U2u2lV3bTm2NfMW5eUHSK80Z2CvMvfZF7PzTH1cUTV/5H+vTtD96fW4+lzn+kAXFz/krxHqC7faYCg=="
+  }
+}
