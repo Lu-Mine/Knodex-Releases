@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "platform": "windows-x64",
+  "version": "0.2.0",
+  "build": 9,
+  "commit": "4ebba35337c87439a93f8d8ef86fd9dead74de0e",
+  "releasedAt": "2026-12-16T23:46:18.385Z",
+  "notes": "ci(release): cancel superseded dev builds",
+  "files": {
+    "windows-x64": {
+      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/windows-x64-v0.2.0+9/Knodex-0.2.0+9-windows-x64-setup.exe",
+      "size": 13966037,
+      "sha256": "04c0b137673b7713df5753fd0865c0a0ac773613cf7be22389f69b0b49e57ba8"
+    }
+  },
+  "signatures": {
+    "knodex-update-2026-01": "fLoh6lzkBh/9Bn/igQKTZVbVWrBsWWRkZxrRYaVoCzFuC9cBnuVGsF809dz2dInyaa7fIG3yxhPtt4OwiWyuBQ=="
+  }
+}
