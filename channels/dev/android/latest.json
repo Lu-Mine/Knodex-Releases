@@ -2,23 +2,23 @@
   "schema": 2,
   "platform": "android",
   "version": "0.2.0",
-  "build": 9,
-  "commit": "4ebba35337c87439a93f8d8ef86fd9dead74de0e",
-  "releasedAt": "2026-12-16T23:42:05.334Z",
-  "notes": "ci(release): cancel superseded dev builds",
+  "build": 10,
+  "commit": "9e2529d9e8483500285b7d7c4e7700466726145b",
+  "releasedAt": "2026-12-17T21:46:38.139Z",
+  "notes": "fix(dev): sync workspace theme and Windows plugins with the app",
   "files": {
     "android-arm64-v8a": {
-      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/android-v0.2.0+9/Knodex-0.2.0+9-android-arm64-v8a.apk",
-      "size": 26048612,
-      "sha256": "bb00a184fe859d996b7632b749c3288b4ce8f89053dfb9222c2955a7e57d4af1"
+      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/android-v0.2.0+10/Knodex-0.2.0+10-android-arm64-v8a.apk",
+      "size": 26579536,
+      "sha256": "4d8ac5677c6f17da58d0b364cf30d217f30fc86d221681eeb15e1c6d6e7a24d9"
     },
     "android-universal": {
-      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/android-v0.2.0+9/Knodex-0.2.0+9-android-universal.apk",
-      "size": 73377571,
-      "sha256": "1d715a083e7c3acb0072a49a66f59392e21e2db0c348abd3029a70f776942bd1"
+      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/android-v0.2.0+10/Knodex-0.2.0+10-android-universal.apk",
+      "size": 75081195,
+      "sha256": "362c05795262d52185ad7ae096c1da10d19c2507dafb4ecb8c224c46570ceaf6"
     }
   },
   "signatures": {
-    "knodex-update-2026-01": "YMmA2frcFk9SIHw4tYltxZ2ZaFB+RwlxMKyu/Y3K2gaeB5+sWqEu4kaW1ObFlGsKl0Y65EomCuJg+oXIUD1eAQ=="
+    "knodex-update-2026-01": "+4XC3HFRtI5bfgzN9jxzJmsEmeH5GRg41x0h8LVJIfINeyyZndsVyODhcg4hSH4O3TJTcAP4SP60wyYV6+B4CA=="
   }
 }
