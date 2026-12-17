@@ -2,18 +2,18 @@
   "schema": 2,
   "platform": "windows-x64",
   "version": "0.2.0",
-  "build": 9,
-  "commit": "4ebba35337c87439a93f8d8ef86fd9dead74de0e",
-  "releasedAt": "2026-12-16T23:46:18.385Z",
-  "notes": "ci(release): cancel superseded dev builds",
+  "build": 10,
+  "commit": "9e2529d9e8483500285b7d7c4e7700466726145b",
+  "releasedAt": "2026-12-17T21:49:08.511Z",
+  "notes": "fix(dev): sync workspace theme and Windows plugins with the app",
   "files": {
     "windows-x64": {
-      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/windows-x64-v0.2.0+9/Knodex-0.2.0+9-windows-x64-setup.exe",
-      "size": 13966037,
-      "sha256": "04c0b137673b7713df5753fd0865c0a0ac773613cf7be22389f69b0b49e57ba8"
+      "url": "https://github.com/Lu-Mine/Knodex-Releases/releases/download/windows-x64-v0.2.0+10/Knodex-0.2.0+10-windows-x64-setup.exe",
+      "size": 14106266,
+      "sha256": "145a946083ce78c347dc449780ed56abd584449869e328512456848f0fb3055b"
     }
   },
   "signatures": {
-    "knodex-update-2026-01": "fLoh6lzkBh/9Bn/igQKTZVbVWrBsWWRkZxrRYaVoCzFuC9cBnuVGsF809dz2dInyaa7fIG3yxhPtt4OwiWyuBQ=="
+    "knodex-update-2026-01": "B50MBx0YWfUnQ0qIdLLDn7qiNIi1So2XoIDwrNiEuHsWEXWL74x+dlKcEK/iYseiugYulDm4oiLWEQ2TGDxqCA=="
   }
 }
